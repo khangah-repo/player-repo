@@ -11,6 +11,8 @@
   },
   "status": {
     "adsEnable": false,
+    "adsInAppNetworksEnable": false,
+    "adsInAppType": "interstitial",
     "adsWebUrls": [],
     "maxVerSubtitleWebsite": "1.1.0",
     "maxVerContentWebsite": "1.1.0",
@@ -43,7 +45,7 @@
       },
       {
         "title": "QW5pbWV4",
-        "url": "aHR0cHM6Ly9hbmltZXgucHJvLw=="
+        "url": "aHR0cHM6Ly9hbmltZXguaW5nLw=="
       },
       {
         "title": "QmFua21vdmll",
