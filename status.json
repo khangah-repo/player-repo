@@ -1,8 +1,8 @@
 {
   "updateCheck": {
     "android": {
-      "verMin": "1.0.1",
-      "verCurrent": "1.0.1",
+      "verMin": "1.1.2",
+      "verCurrent": "1.1.2",
       "ratingStore": [
         "bXlrZXQ=",
         "YmF6YWFy"
